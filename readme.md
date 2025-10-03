@@ -1,3 +1,6 @@
+A Lite version of Amazon S3, with MinIO, a Opensource blob storage
+
+
 # S3 Lite
 
 S3 Lite is a modern web application for uploading, managing, and downloading files. Inspired by cloud storage platforms like Amazon S3 and Google Drive, it offers a clean, elegant, and responsive UI with secure login and signup functionality.
