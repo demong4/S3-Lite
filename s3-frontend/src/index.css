@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* Optional: global dark theme */
+body {
+  @apply bg-gray-900 text-white min-h-screen;
+}
