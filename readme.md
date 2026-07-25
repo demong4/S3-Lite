@@ -2,14 +2,6 @@
 
 A lightweight, cloud-inspired object storage application built to mimic the core functionality of Amazon S3. S3 Lite provides secure user authentication, file upload/download capabilities, and an intuitive dashboard for managing stored files through a modern web interface.
 
-## Preview
-
-<!-- Add screenshots/GIFs here -->
-
-<p align="center">
-  <img src="docs/dashboard.png" width="800" alt="Dashboard">
-</p>
-
 ---
 
 ## Features
@@ -193,22 +185,6 @@ npm run dev
 - Storage Usage Analytics
 - Multi-file Upload
 - File Versioning
-
----
-
-## Screenshots
-
-### Login
-
-> Add screenshot here
-
-### Dashboard
-
-> Add screenshot here
-
-### Upload
-
-> Add screenshot here
 
 ---
 
