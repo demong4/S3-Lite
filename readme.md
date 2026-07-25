@@ -40,21 +40,23 @@ A lightweight, cloud-inspired object storage application built to mimic the core
 ## Tech Stack
 
 ### Frontend
-- React.js
-- Tailwind CSS
+- React.js (React 19)
+- Vite
+- Tailwind CSS (v4)
 - React Router DOM
 - Axios
 - React Hot Toast
 
 ### Backend
 - Node.js
-- Express.js
+- Express.js (v5)
 - JWT Authentication
 - Multer (File Uploads)
+- MinIO Client (Object Storage)
 
-### Database
-- MongoDB
-- Mongoose
+### Database & Storage
+- MongoDB & Mongoose
+- MinIO Object Storage
 
 ---
 
@@ -62,20 +64,30 @@ A lightweight, cloud-inspired object storage application built to mimic the core
 
 ```
 S3-Lite
-├── client/
+├── s3-frontend/
 │   ├── src/
-│   ├── components/
-│   ├── pages/
-│   └── services/
+│   │   ├── components/
+│   │   │   ├── FileDashboard.jsx
+│   │   │   ├── FileUpload.jsx
+│   │   │   ├── Login.jsx
+│   │   │   └── Signup.jsx
+│   │   ├── api.js
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── vite.config.js
+│   └── package.json
 │
-├── server/
-│   ├── controllers/
-│   ├── routes/
-│   ├── middleware/
+├── s3-backend/
 │   ├── models/
-│   └── uploads/
+│   │   ├── File.js
+│   │   └── Users.js
+│   ├── tests/
+│   ├── server.js
+│   ├── .env
+│   └── package.json
 │
-└── README.md
+└── readme.md
 ```
 
 ---
@@ -86,23 +98,22 @@ S3-Lite
 
 ```bash
 git clone https://github.com/demong4/S3-Lite.git
-
 cd S3-Lite
 ```
 
 ### Install dependencies
 
-Frontend
+Frontend:
 
 ```bash
-cd client
+cd s3-frontend
 npm install
 ```
 
-Backend
+Backend:
 
 ```bash
-cd server
+cd s3-backend
 npm install
 ```
 
@@ -110,32 +121,32 @@ npm install
 
 ## Environment Variables
 
-Create a `.env` file inside the backend directory.
+Create a `.env` file inside the `s3-backend` directory:
 
 ```env
 PORT=5000
-
-MONGO_URI=your_mongodb_connection_string
-
-JWT_SECRET=your_jwt_secret
-
-UPLOAD_DIR=uploads
+MONGO_URI=mongodb://localhost:27017/s3lite
+JWT_SECRET=supersecret
+MINIO_ADMIN=admin
+MINIO_PASS=password
 ```
 
 ---
 
 ## Run the Application
 
-Backend
+Backend:
 
 ```bash
-npm run dev
+cd s3-backend
+node server.js
 ```
 
-Frontend
+Frontend:
 
 ```bash
-npm start
+cd s3-frontend
+npm run dev
 ```
 
 ---
